@@ -1,0 +1,24 @@
+prefix,vendor
+080027,VirtualBox virtual NIC
+0A0027,VirtualBox virtual NIC
+000569,VMware virtual NIC
+000C29,VMware virtual NIC
+001C14,VMware virtual NIC
+005056,VMware virtual NIC
+00155D,Microsoft Hyper-V
+0003FF,Microsoft virtual NIC
+001C42,Parallels virtual NIC
+525400,QEMU/KVM virtual NIC
+00163E,Xen virtual NIC
+B827EB,Raspberry Pi
+DCA632,Raspberry Pi
+E45F01,Raspberry Pi
+00000C,Cisco Systems
+00188B,Dell
+001A11,Google
+001451,Apple
+F0DBF8,Apple
+ACBC32,Apple
+001B21,Intel
+3C9772,Intel
+001321,Hewlett Packard

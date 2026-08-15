@@ -1,0 +1,8 @@
+# NetScan has no third-party runtime dependencies.
+# Everything is built on the Python 3.8+ standard library.
+#
+# For building a standalone executable only, install PyInstaller:
+#   pip install pyinstaller
+#
+# On Windows, raw-socket features additionally need the Npcap driver:
+#   https://npcap.com  (install with "WinPcap API-compatible mode")
